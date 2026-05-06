@@ -1,12 +1,13 @@
 # About PCIIyx Editor
-This application is improved version of its predecessor PCtyx, with additional features of its own and some from Cytus2/Cylheim, to be compatible with Cytoid.
+This application is an improved version of its predecessor PCtyx, with additional features of its own and some from Cytus2/Cylheim, to be compatible with Cytoid.
 This project is solely used as one of the custom chart application for Cytoid and/or personal use; this project is not intended for commercial purpose.
+
 This project is currently in its Alpha stage, thus the features may not work properly.
 
 # Download
 Download is not required; The application runs in HTML5. [Click here](https://xionuzuki.github.io/PCIIyx-Editor/)
-Note that this application cannot run on mobile due to poor performances.
 
+Note that this application cannot run on mobile due to poor performances on mobile web browsers.
 ## Debugging Shortcuts
 - F10 - Export chart in JSON text
 - Ctrl + F10 - Export the editor object in JSON text 
