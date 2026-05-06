@@ -1,0 +1,83 @@
+{
+	"chart": {
+	"format_version":0,
+	"time_base":960,
+	"music_duration": -1,
+	"start_offset_time":0,
+	"music_offset":0,
+	"page_list": [],
+	"tempo_list":[
+		{
+			"tick":0,
+			"value":1000000
+		}
+	],
+	"event_order_list":[],
+	"note_list":[]
+	},
+	"level": {
+  "version": 1,
+  "schema_version": 2,
+
+  "id": "(charter).(title)",
+  
+  "title": "",
+  "title_localized": "",
+
+  "artist": "",
+  "artist_localized": "",
+  "artist_source": "",
+
+  "illustrator": "",
+  "illustrator_source": "",
+
+  "charter": "",
+  
+  "music": {
+    "path": ""
+  },
+  
+  "music_preview": {
+    "path": ""
+  },
+  "background": {
+    "path": ""
+  },
+  "charts": [
+    {
+      "type": "easy",
+      "difficulty": 1,
+    "path": "",
+	  "music_override": {
+      	"path": ""
+      },
+      "storyboard": {
+      	"path": ""
+      }
+    },
+    {
+      "type": "hard",
+      "difficulty": 8,
+      "path": "",
+	  "music_override": {
+      	"path": ""
+      },
+      "storyboard": {
+      	"path": ""
+      }
+    },
+    {
+      "type": "extreme",
+      "difficulty": 15,
+      "path": "",
+      "music_override": {
+      	"path": ""
+      },
+      "storyboard": {
+      	"path": ""
+      }
+    }
+  ]
+  
+}
+}
