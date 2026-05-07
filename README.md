@@ -5,7 +5,7 @@ This project is solely used as one of the custom chart application for Cytoid an
 This project is currently in its Alpha stage, thus the features may not work properly.
 
 # Download
-Download is not required; The application runs in HTML5. [Click here](https://xionuzuki.github.io/PCIIyx-Editor/)
+Download is not required; The application runs in HTML5, as long as the web browser supports WebGL. [Click here](https://xionuzuki.github.io/PCIIyx-Editor/)
 
 Note that this application cannot run on mobile due to poor performances on mobile web browsers.
 ## Debugging Shortcuts
